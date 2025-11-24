@@ -162,11 +162,13 @@ UI opens at:
 
 ---
 
-## 🖥️ Screenshots
+
 
 ## 🖥️ UI Screenshot
 
-![PatentIQ UI](images\home.png)
+<p align="center">
+  <img src="images/home.png" width="700">
+</p>
 
 
 ```
