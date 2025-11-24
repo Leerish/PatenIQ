@@ -164,7 +164,10 @@ UI opens at:
 
 ## 🖥️ Screenshots
 
-(You can add screenshots later)
+## 🖥️ UI Screenshot
+
+![PatentIQ UI](images\home.png)
+
 
 ```
 🔎 Search Interface  
