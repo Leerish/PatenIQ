@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+*.venv/
+
+# Data files
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# Logs
+*.log
+
+# Streamlit cache
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+env.txt
